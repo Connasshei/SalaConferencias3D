@@ -1,0 +1,996 @@
+{
+  "companies": [
+    {
+      "id": "comp-norte",
+      "name": "NorteLogística S.A.",
+      "industry": "Logística y Cadena de Suministro",
+      "maxConcurrentPlayers": 24,
+      "createdAt": "2026-12-16T01:31:50.888Z"
+    },
+    {
+      "id": "comp-vertice",
+      "name": "Vértice Retail",
+      "industry": "Comercio Omnicanal",
+      "maxConcurrentPlayers": 16,
+      "createdAt": "2026-12-16T01:31:50.888Z"
+    }
+  ],
+  "teams": [
+    {
+      "id": "team-alfa",
+      "companyId": "comp-norte",
+      "name": "Escuadrón Operaciones Alfa",
+      "department": "Operaciones y Despacho"
+    },
+    {
+      "id": "team-beta",
+      "companyId": "comp-vertice",
+      "name": "Célula Producto Digital",
+      "department": "Experiencia de Cliente"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "scen-crisis-entrega",
+      "title": "Crisis de Entrega con Cliente Clave",
+      "description": "Un pedido estratégico presenta retrasos críticos. El equipo debe reasignar roles, destrabar conflictos inter-área y cumplir el cierre en plazo corto.",
+      "complexity": "alta",
+      "durationMinutes": 25,
+      "stressLevel": 68,
+      "objectives": [
+        "Alinear prioridades entre Operaciones y Tecnología en menos de 10 minutos",
+        "Resolver el bloqueo de inventario sin escalar el conflicto",
+        "Completar 3 entregables críticos antes del cierre del temporizador"
+      ],
+      "conflictTemplates": [
+        {
+          "title": "Disputa por prioridad de despacho",
+          "description": "Operaciones exige liberar el lote A de inmediato, pero Calidad detectó observaciones pendientes.",
+          "complexity": "alta",
+          "delayImpactMinutes": 18
+        },
+        {
+          "title": "Sobrecarga en soporte técnico",
+          "description": "Dos frentes solicitan al mismo especialista al mismo tiempo generando cuello de botella.",
+          "complexity": "media",
+          "delayImpactMinutes": 12
+        }
+      ]
+    },
+    {
+      "id": "scen-lanzamiento",
+      "title": "Lanzamiento Acelerado de Campaña",
+      "description": "Coordinación multidisciplinaria con tiempos ajustados para lanzar un nuevo portal sin fricciones entre diseño y desarrollo.",
+      "complexity": "media",
+      "durationMinutes": 20,
+      "stressLevel": 52,
+      "objectives": [
+        "Definir responsables claros por cada frente de trabajo",
+        "Superar la ronda cooperativa de sincronización de entregas",
+        "Celebrar hitos en sala de convivencia manteniendo cohesión"
+      ],
+      "conflictTemplates": [
+        {
+          "title": "Cambio de alcance de último minuto",
+          "description": "Comercial solicita ajustar el flujo principal a mitad de la simulación.",
+          "complexity": "media",
+          "delayImpactMinutes": 14
+        }
+      ]
+    },
+    {
+      "id": "scen-onboarding",
+      "title": "Integración de Equipo Híbrido",
+      "description": "Escenario inicial de baja complejidad para practicar comunicación en sala, delegación básica y pausas activas.",
+      "complexity": "baja",
+      "durationMinutes": 15,
+      "stressLevel": 30,
+      "objectives": [
+        "Asignar roles iniciales en la Recepción Central",
+        "Coordinar tareas en la Sala de Reuniones Norte"
+      ],
+      "conflictTemplates": [
+        {
+          "title": "Malentendido en horario de entrega",
+          "description": "Dos integrantes interpretaron distinta zona horaria para la reunión.",
+          "complexity": "baja",
+          "delayImpactMinutes": 8
+        }
+      ]
+    }
+  ],
+  "activeSession": {
+    "id": "sess-1797392024339",
+    "roomCode": "IMP-803",
+    "roomName": "Sala E2E mxpkssbb",
+    "companyId": "comp-norte",
+    "teamId": "team-alfa",
+    "scenarioId": "scen-crisis-entrega",
+    "status": "finalizada",
+    "startedAt": "2026-12-16T03:34:11.638Z",
+    "remainingSeconds": 0,
+    "stressIndex": 68,
+    "objectivesCompleted": 0,
+    "totalObjectives": 3,
+    "delayRiskMinutes": 0
+  },
+  "players": [
+    {
+      "id": "pl-sofia",
+      "name": "Sofía Mendoza",
+      "companyId": "comp-norte",
+      "teamId": "team-alfa",
+      "teamRole": "Líder de Proyecto",
+      "avatar": {
+        "skinColor": "#f1c27d",
+        "shirtColor": "#2563eb",
+        "pantsColor": "#1e293b",
+        "hairColor": "#292524",
+        "accessory": "glasses"
+      },
+      "room": "arena",
+      "x": 1.1347277153861883,
+      "z": 11.935446093729386,
+      "yaw": -1.5707963267948966,
+      "online": true,
+      "voiceActive": false,
+      "consentAccepted": true,
+      "stats": {
+        "tasksCompleted": 3,
+        "tasksAssigned": 4,
+        "rolesCoordinated": 3,
+        "conflictsResolved": 2,
+        "avgResponseSeconds": 14,
+        "stressPerformanceScore": 86,
+        "minigamePoints": 140,
+        "minigameCoopAssists": 3,
+        "messagesSent": 7,
+        "convivenciaCount": 2
+      },
+      "coachRating": 85,
+      "y": 0
+    },
+    {
+      "id": "pl-mateo",
+      "name": "Mateo Herrera",
+      "companyId": "comp-norte",
+      "teamId": "team-alfa",
+      "teamRole": "Coordinador Técnico",
+      "avatar": {
+        "skinColor": "#e0ac69",
+        "shirtColor": "#0f766e",
+        "pantsColor": "#334155",
+        "hairColor": "#0f172a",
+        "accessory": "headphones"
+      },
+      "room": "crisis",
+      "x": 11.5,
+      "z": -9.5,
+      "yaw": -0.6,
+      "online": true,
+      "voiceActive": true,
+      "consentAccepted": true,
+      "stats": {
+        "tasksCompleted": 2,
+        "tasksAssigned": 3,
+        "rolesCoordinated": 2,
+        "conflictsResolved": 1,
+        "avgResponseSeconds": 19,
+        "stressPerformanceScore": 76,
+        "minigamePoints": 120,
+        "minigameCoopAssists": 2,
+        "messagesSent": 5,
+        "convivenciaCount": 1
+      },
+      "coachRating": 76
+    },
+    {
+      "id": "pl-valeria",
+      "name": "Valeria Ríos",
+      "companyId": "comp-norte",
+      "teamId": "team-alfa",
+      "teamRole": "Mediador de Conflictos",
+      "avatar": {
+        "skinColor": "#ffdbac",
+        "shirtColor": "#b45309",
+        "pantsColor": "#1e293b",
+        "hairColor": "#7c2d12",
+        "accessory": "visor"
+      },
+      "room": "meeting",
+      "x": -11.5,
+      "z": -9.5,
+      "yaw": 0.7,
+      "online": true,
+      "voiceActive": false,
+      "consentAccepted": true,
+      "stats": {
+        "tasksCompleted": 2,
+        "tasksAssigned": 3,
+        "rolesCoordinated": 2,
+        "conflictsResolved": 2,
+        "avgResponseSeconds": 17,
+        "stressPerformanceScore": 81,
+        "minigamePoints": 110,
+        "minigameCoopAssists": 3,
+        "messagesSent": 6,
+        "convivenciaCount": 2
+      },
+      "coachRating": 82
+    },
+    {
+      "id": "pl-diego",
+      "name": "Diego Paredes",
+      "companyId": "comp-norte",
+      "teamId": "team-alfa",
+      "teamRole": "Analista de Entregas",
+      "avatar": {
+        "skinColor": "#c68642",
+        "shirtColor": "#4338ca",
+        "pantsColor": "#0f172a",
+        "hairColor": "#1c1917",
+        "accessory": "cap"
+      },
+      "room": "arena",
+      "x": 12.2,
+      "z": 9.8,
+      "yaw": 2.3,
+      "online": true,
+      "voiceActive": true,
+      "consentAccepted": true,
+      "stats": {
+        "tasksCompleted": 1,
+        "tasksAssigned": 3,
+        "rolesCoordinated": 1,
+        "conflictsResolved": 0,
+        "avgResponseSeconds": 28,
+        "stressPerformanceScore": 61,
+        "minigamePoints": 185,
+        "minigameCoopAssists": 1,
+        "messagesSent": 5,
+        "convivenciaCount": 1
+      },
+      "coachRating": 60
+    },
+    {
+      "id": "pl-1797385495168-101",
+      "name": "Benjo",
+      "companyId": "comp-norte",
+      "teamId": "team-alfa",
+      "teamRole": "Especialista UX",
+      "avatar": {
+        "skinColor": "#f1c27d",
+        "shirtColor": "#ea580c",
+        "pantsColor": "#1e293b",
+        "hairColor": "#292524",
+        "accessory": "none"
+      },
+      "room": "arena",
+      "x": 7.834948759497152,
+      "z": 6.6430826756615,
+      "yaw": 1.5707963267948966,
+      "online": true,
+      "voiceActive": true,
+      "consentAccepted": true,
+      "teleportSeq": 1,
+      "stats": {
+        "tasksCompleted": 0,
+        "tasksAssigned": 0,
+        "rolesCoordinated": 1,
+        "conflictsResolved": 0,
+        "avgResponseSeconds": 18,
+        "stressPerformanceScore": 75,
+        "minigamePoints": 0,
+        "minigameCoopAssists": 0,
+        "messagesSent": 4,
+        "convivenciaCount": 0
+      },
+      "y": 0
+    },
+    {
+      "id": "pl-1797385577311-809",
+      "name": "xd",
+      "companyId": "comp-norte",
+      "teamId": "team-alfa",
+      "teamRole": "Líder de Proyecto",
+      "avatar": {
+        "skinColor": "#f1c27d",
+        "shirtColor": "#0284c7",
+        "pantsColor": "#1e293b",
+        "hairColor": "#292524",
+        "accessory": "none"
+      },
+      "room": "arena",
+      "x": 10.321559504830628,
+      "z": 13.529184138855987,
+      "yaw": -0.028159999996423723,
+      "online": true,
+      "voiceActive": false,
+      "consentAccepted": true,
+      "teleportSeq": 1,
+      "stats": {
+        "tasksCompleted": 0,
+        "tasksAssigned": 0,
+        "rolesCoordinated": 1,
+        "conflictsResolved": 0,
+        "avgResponseSeconds": 18,
+        "stressPerformanceScore": 75,
+        "minigamePoints": 0,
+        "minigameCoopAssists": 0,
+        "messagesSent": 2,
+        "convivenciaCount": 0
+      },
+      "y": 0
+    },
+    {
+      "id": "pl-1797385990830-179",
+      "name": "pedro",
+      "companyId": "comp-norte",
+      "teamId": "team-alfa",
+      "teamRole": "Coordinador Técnico",
+      "avatar": {
+        "skinColor": "#f1c27d",
+        "shirtColor": "#2563eb",
+        "pantsColor": "#1e293b",
+        "hairColor": "#292524",
+        "accessory": "none"
+      },
+      "room": "arena",
+      "x": 7.662804501828245,
+      "z": 10.953494246664944,
+      "yaw": -0.7853981633974483,
+      "online": true,
+      "voiceActive": false,
+      "consentAccepted": true,
+      "teleportSeq": 1,
+      "stats": {
+        "tasksCompleted": 0,
+        "tasksAssigned": 0,
+        "rolesCoordinated": 0,
+        "conflictsResolved": 0,
+        "avgResponseSeconds": 18,
+        "stressPerformanceScore": 75,
+        "minigamePoints": 0,
+        "minigameCoopAssists": 0,
+        "messagesSent": 0,
+        "convivenciaCount": 0
+      },
+      "y": 0
+    },
+    {
+      "id": "pl-1797391548642-215",
+      "name": "Beto E2E",
+      "companyId": "comp-norte",
+      "teamId": "team-alfa",
+      "teamRole": "Coordinador Técnico",
+      "avatar": {
+        "skinColor": "#f1c27d",
+        "shirtColor": "#0f766e",
+        "pantsColor": "#1e293b",
+        "hairColor": "#292524",
+        "accessory": "none"
+      },
+      "room": "lobby",
+      "x": 0,
+      "z": 2.5,
+      "yaw": 0,
+      "online": true,
+      "voiceActive": true,
+      "consentAccepted": true,
+      "teleportSeq": 1,
+      "stats": {
+        "tasksCompleted": 0,
+        "tasksAssigned": 0,
+        "rolesCoordinated": 0,
+        "conflictsResolved": 0,
+        "avgResponseSeconds": 18,
+        "stressPerformanceScore": 75,
+        "minigamePoints": 0,
+        "minigameCoopAssists": 0,
+        "messagesSent": 0,
+        "convivenciaCount": 0
+      }
+    },
+    {
+      "id": "pl-1797391563163-292",
+      "name": "Caro E2E",
+      "companyId": "comp-norte",
+      "teamId": "team-alfa",
+      "teamRole": "Coordinador Técnico",
+      "avatar": {
+        "skinColor": "#f1c27d",
+        "shirtColor": "#7c3aed",
+        "pantsColor": "#1e293b",
+        "hairColor": "#292524",
+        "accessory": "none"
+      },
+      "room": "lobby",
+      "x": 1.2,
+      "z": 2.5,
+      "yaw": 0,
+      "online": true,
+      "voiceActive": true,
+      "consentAccepted": true,
+      "teleportSeq": 1,
+      "stats": {
+        "tasksCompleted": 0,
+        "tasksAssigned": 0,
+        "rolesCoordinated": 0,
+        "conflictsResolved": 0,
+        "avgResponseSeconds": 18,
+        "stressPerformanceScore": 75,
+        "minigamePoints": 0,
+        "minigameCoopAssists": 0,
+        "messagesSent": 0,
+        "convivenciaCount": 0
+      }
+    },
+    {
+      "id": "pl-1797391677859-894",
+      "name": "Beto E2E",
+      "companyId": "comp-norte",
+      "teamId": "team-alfa",
+      "teamRole": "Coordinador Técnico",
+      "avatar": {
+        "skinColor": "#f1c27d",
+        "shirtColor": "#db2777",
+        "pantsColor": "#1e293b",
+        "hairColor": "#292524",
+        "accessory": "none"
+      },
+      "room": "lobby",
+      "x": 2.4,
+      "z": 2.5,
+      "yaw": 0,
+      "online": true,
+      "voiceActive": true,
+      "consentAccepted": true,
+      "teleportSeq": 1,
+      "stats": {
+        "tasksCompleted": 0,
+        "tasksAssigned": 0,
+        "rolesCoordinated": 0,
+        "conflictsResolved": 0,
+        "avgResponseSeconds": 18,
+        "stressPerformanceScore": 75,
+        "minigamePoints": 0,
+        "minigameCoopAssists": 0,
+        "messagesSent": 0,
+        "convivenciaCount": 0
+      }
+    },
+    {
+      "id": "pl-1797391691897-444",
+      "name": "Caro E2E",
+      "companyId": "comp-norte",
+      "teamId": "team-alfa",
+      "teamRole": "Coordinador Técnico",
+      "avatar": {
+        "skinColor": "#f1c27d",
+        "shirtColor": "#ea580c",
+        "pantsColor": "#1e293b",
+        "hairColor": "#292524",
+        "accessory": "none"
+      },
+      "room": "lobby",
+      "x": -2.4,
+      "z": 2.5,
+      "yaw": 0,
+      "online": true,
+      "voiceActive": true,
+      "consentAccepted": true,
+      "teleportSeq": 1,
+      "stats": {
+        "tasksCompleted": 0,
+        "tasksAssigned": 0,
+        "rolesCoordinated": 0,
+        "conflictsResolved": 0,
+        "avgResponseSeconds": 18,
+        "stressPerformanceScore": 75,
+        "minigamePoints": 0,
+        "minigameCoopAssists": 0,
+        "messagesSent": 0,
+        "convivenciaCount": 0
+      }
+    },
+    {
+      "id": "pl-1797392032946-489",
+      "name": "Beto E2E",
+      "companyId": "comp-norte",
+      "teamId": "team-alfa",
+      "teamRole": "Coordinador Técnico",
+      "avatar": {
+        "skinColor": "#f1c27d",
+        "shirtColor": "#0284c7",
+        "pantsColor": "#1e293b",
+        "hairColor": "#292524",
+        "accessory": "none"
+      },
+      "room": "lobby",
+      "x": -1.7107513821655345,
+      "z": -1.1500000000000001,
+      "yaw": 3.141592653589793,
+      "online": true,
+      "voiceActive": true,
+      "consentAccepted": true,
+      "teleportSeq": 1,
+      "stats": {
+        "tasksCompleted": 0,
+        "tasksAssigned": 0,
+        "rolesCoordinated": 0,
+        "conflictsResolved": 0,
+        "avgResponseSeconds": 18,
+        "stressPerformanceScore": 75,
+        "minigamePoints": 0,
+        "minigameCoopAssists": 0,
+        "messagesSent": 0,
+        "convivenciaCount": 0
+      },
+      "y": 0
+    },
+    {
+      "id": "pl-1797392045148-735",
+      "name": "Caro E2E",
+      "companyId": "comp-norte",
+      "teamId": "team-alfa",
+      "teamRole": "Coordinador Técnico",
+      "avatar": {
+        "skinColor": "#f1c27d",
+        "shirtColor": "#2563eb",
+        "pantsColor": "#1e293b",
+        "hairColor": "#292524",
+        "accessory": "none"
+      },
+      "room": "lobby",
+      "x": 0,
+      "z": 2.5,
+      "yaw": 0,
+      "online": true,
+      "voiceActive": true,
+      "consentAccepted": true,
+      "teleportSeq": 1,
+      "stats": {
+        "tasksCompleted": 0,
+        "tasksAssigned": 0,
+        "rolesCoordinated": 0,
+        "conflictsResolved": 0,
+        "avgResponseSeconds": 18,
+        "stressPerformanceScore": 75,
+        "minigamePoints": 0,
+        "minigameCoopAssists": 0,
+        "messagesSent": 0,
+        "convivenciaCount": 0
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-1",
+      "sessionId": "sess-1",
+      "title": "Validar manifiesto de ruta urgente",
+      "description": "Confirmar ventanas de entrega con el centro de distribución norte.",
+      "assigneeId": "pl-sofia",
+      "assignedRole": "Líder de Proyecto",
+      "status": "completada",
+      "priority": "alta",
+      "dueMinutes": 8,
+      "createdAt": "2026-12-16T01:31:50.888Z",
+      "completedAt": "2026-12-16T01:31:50.888Z"
+    },
+    {
+      "id": "task-2",
+      "sessionId": "sess-1",
+      "title": "Liberar lote A tras inspección de calidad",
+      "description": "Desbloquear el despacho detenido por discrepancia entre Calidad y Operaciones.",
+      "assigneeId": "pl-mateo",
+      "assignedRole": "Coordinador Técnico",
+      "status": "bloqueada",
+      "priority": "urgente",
+      "dueMinutes": 6,
+      "blockedByConflictId": "conf-1",
+      "createdAt": "2026-12-16T01:31:50.888Z"
+    },
+    {
+      "id": "task-3",
+      "sessionId": "sess-1",
+      "title": "Acordar protocolo de comunicación con cliente",
+      "description": "Definir vocero y tiempos de actualización en Sala de Reuniones.",
+      "assigneeId": "pl-valeria",
+      "assignedRole": "Mediador de Conflictos",
+      "status": "en_progreso",
+      "priority": "alta",
+      "dueMinutes": 12,
+      "createdAt": "2026-12-16T01:31:50.888Z"
+    },
+    {
+      "id": "task-4",
+      "sessionId": "sess-1",
+      "title": "Sincronizar tablero de métricas de entrega",
+      "description": "Actualizar indicadores de cumplimiento antes de finalizar el bloque.",
+      "assigneeId": "pl-diego",
+      "assignedRole": "Analista de Entregas",
+      "status": "pendiente",
+      "priority": "normal",
+      "dueMinutes": 15,
+      "createdAt": "2026-12-16T01:31:50.888Z"
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "conf-1",
+      "sessionId": "sess-1",
+      "title": "Disputa por prioridad de despacho en Lote A",
+      "description": "Operaciones presiona para enviar sin re-etiquetado, pero Calidad bloqueó la salida por riesgo de devolución.",
+      "complexity": "alta",
+      "status": "activo",
+      "affectedTaskId": "task-2",
+      "involvedPlayerIds": [
+        "pl-mateo",
+        "pl-valeria",
+        "pl-sofia"
+      ],
+      "delayMinutesAccrued": 18,
+      "resolutionOptions": [
+        {
+          "id": "opt-1",
+          "label": "Reasignar 2 apoyos para re-etiquetado rápido y mantener calidad",
+          "style": "colaborativa",
+          "effectiveness": 95
+        },
+        {
+          "id": "opt-2",
+          "label": "Ordenar salida inmediata bajo responsabilidad unilateral",
+          "style": "directiva",
+          "effectiveness": 68
+        },
+        {
+          "id": "opt-3",
+          "label": "Posponer decisión hasta la siguiente reunión",
+          "style": "evasiva",
+          "effectiveness": 20
+        }
+      ],
+      "createdAt": "2026-12-16T01:31:50.888Z"
+    },
+    {
+      "id": "conf-0",
+      "sessionId": "sess-1",
+      "title": "Desalineación inicial de roles en recepción",
+      "description": "Dos analistas asumieron la misma tarea de monitoreo duplicando esfuerzo.",
+      "complexity": "baja",
+      "status": "resuelto",
+      "involvedPlayerIds": [
+        "pl-sofia",
+        "pl-valeria"
+      ],
+      "delayMinutesAccrued": 6,
+      "resolutionOptions": [
+        {
+          "id": "opt-prev-1",
+          "label": "Dividir frentes y documentar responsables en tablero",
+          "style": "colaborativa",
+          "effectiveness": 92
+        }
+      ],
+      "resolvedByPlayerId": "pl-sofia",
+      "resolutionNotes": "Roles divididos en tablero en menos de 3 minutos.",
+      "createdAt": "2026-12-16T01:31:50.888Z",
+      "resolvedAt": "2026-12-16T01:31:50.888Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-1",
+      "sessionId": "sess-1",
+      "room": "lobby",
+      "senderId": "coach-1",
+      "senderName": "Coach Lucía Vega (Impulsa)",
+      "senderRole": "facilitator",
+      "text": "Bienvenidos a la simulación. Recuerden coordinar roles en recepción antes de entrar a Sala de Crisis.",
+      "kind": "intervention",
+      "createdAt": "2026-12-16T01:31:50.888Z"
+    },
+    {
+      "id": "msg-2",
+      "sessionId": "sess-1",
+      "room": "crisis",
+      "senderId": "pl-mateo",
+      "senderName": "Mateo Herrera",
+      "senderRole": "player",
+      "text": "El lote A quedó detenido en revisión. Necesitamos mediación rápida para no retrasar el despacho.",
+      "kind": "chat",
+      "createdAt": "2026-12-16T01:31:50.888Z"
+    },
+    {
+      "id": "msg-3",
+      "sessionId": "sess-1",
+      "room": "meeting",
+      "senderId": "pl-valeria",
+      "senderName": "Valeria Ríos",
+      "senderRole": "player",
+      "text": "Estoy preparando el protocolo de acuerdo. Si Sofía reasigna un apoyo, destrabamos calidad en 4 minutos.",
+      "kind": "chat",
+      "createdAt": "2026-12-16T01:31:50.888Z"
+    },
+    {
+      "id": "msg-1797385458565",
+      "sessionId": "sess-1797385458565",
+      "room": "lobby",
+      "senderId": "system",
+      "senderName": "Administrador Impulsa",
+      "senderRole": "admin",
+      "text": "Sala \"Sala de Simulación\" (IMP-171) abierta para \"Crisis de Entrega con Cliente Clave\". El Administrador asignará los roles antes de iniciar.",
+      "kind": "system",
+      "createdAt": "2026-12-16T01:44:18.565Z"
+    },
+    {
+      "id": "msg-1797385502953-0",
+      "sessionId": "sess-1797385458565",
+      "room": "lobby",
+      "senderId": "pl-1797385495168-101",
+      "senderName": "Benjo",
+      "senderRole": "player",
+      "text": "ola",
+      "kind": "chat",
+      "createdAt": "2026-12-16T01:45:02.954Z"
+    },
+    {
+      "id": "msg-1797385507185-851",
+      "sessionId": "sess-1797385458565",
+      "room": "lobby",
+      "senderId": "pl-1797385495168-101",
+      "senderName": "Benjo",
+      "senderRole": "player",
+      "text": "Cómo estas",
+      "kind": "chat",
+      "createdAt": "2026-12-16T01:45:07.185Z"
+    },
+    {
+      "id": "msg-1797385508528-911",
+      "sessionId": "sess-1797385458565",
+      "room": "lobby",
+      "senderId": "pl-1797385495168-101",
+      "senderName": "Benjo",
+      "senderRole": "player",
+      "text": "jefecito",
+      "kind": "chat",
+      "createdAt": "2026-12-16T01:45:08.528Z"
+    },
+    {
+      "id": "msg-1797385510811-47",
+      "sessionId": "sess-1797385458565",
+      "room": "lobby",
+      "senderId": "admin",
+      "senderName": "Administrador enrique",
+      "senderRole": "admin",
+      "text": "alo?",
+      "kind": "chat",
+      "createdAt": "2026-12-16T01:45:10.811Z"
+    },
+    {
+      "id": "msg-1797385511980-895",
+      "sessionId": "sess-1797385458565",
+      "room": "lobby",
+      "senderId": "pl-1797385495168-101",
+      "senderName": "Benjo",
+      "senderRole": "player",
+      "text": ":>",
+      "kind": "chat",
+      "createdAt": "2026-12-16T01:45:11.980Z"
+    },
+    {
+      "id": "msg-1797385601094-928",
+      "sessionId": "sess-1797385458565",
+      "room": "lobby",
+      "senderId": "pl-diego",
+      "senderName": "Diego Paredes",
+      "senderRole": "player",
+      "text": "JESU",
+      "kind": "chat",
+      "createdAt": "2026-12-16T01:46:41.094Z"
+    },
+    {
+      "id": "msg-1797385611697-994",
+      "sessionId": "sess-1797385458565",
+      "room": "lobby",
+      "senderId": "pl-diego",
+      "senderName": "Diego Paredes",
+      "senderRole": "player",
+      "text": "JEBUS",
+      "kind": "chat",
+      "createdAt": "2026-12-16T01:46:51.697Z"
+    },
+    {
+      "id": "msg-1797385625094-680",
+      "sessionId": "sess-1797385458565",
+      "room": "lobby",
+      "senderId": "facilitator",
+      "senderName": "Diego Paredes",
+      "senderRole": "facilitator",
+      "text": "OH JEBUS AYUDAME",
+      "kind": "chat",
+      "createdAt": "2026-12-16T01:47:05.094Z"
+    },
+    {
+      "id": "msg-1797385651666-4",
+      "sessionId": "sess-1797385458565",
+      "room": "lobby",
+      "senderId": "pl-1797385577311-809",
+      "senderName": "xd",
+      "senderRole": "player",
+      "text": "pejis",
+      "kind": "chat",
+      "createdAt": "2026-12-16T01:47:31.666Z"
+    },
+    {
+      "id": "msg-1797385664769-567",
+      "sessionId": "sess-1797385458565",
+      "room": "lobby",
+      "senderId": "pl-1797385577311-809",
+      "senderName": "xd",
+      "senderRole": "player",
+      "text": "jajaja",
+      "kind": "chat",
+      "createdAt": "2026-12-16T01:47:44.769Z"
+    },
+    {
+      "id": "msg-1797385681570",
+      "sessionId": "sess-1797385458565",
+      "room": "global",
+      "senderId": "system",
+      "senderName": "Administrador Impulsa",
+      "senderRole": "admin",
+      "text": "El Administrador inició el juego: \"Crisis de Entrega con Cliente Clave\" está ahora en vivo.",
+      "kind": "system",
+      "createdAt": "2026-12-16T01:48:01.570Z"
+    },
+    {
+      "id": "msg-1797391538939",
+      "sessionId": "sess-1797391538939",
+      "room": "lobby",
+      "senderId": "system",
+      "senderName": "Administrador Impulsa",
+      "senderRole": "admin",
+      "text": "Sala \"Sala E2E mxpkic7b\" (IMP-965) abierta para \"Crisis de Entrega con Cliente Clave\". El Administrador asignará los roles antes de iniciar.",
+      "kind": "system",
+      "createdAt": "2026-12-16T03:25:38.939Z"
+    },
+    {
+      "id": "msg-1797391666941",
+      "sessionId": "sess-1797391666940",
+      "room": "lobby",
+      "senderId": "system",
+      "senderName": "Administrador Impulsa",
+      "senderRole": "admin",
+      "text": "Sala \"Sala E2E mxpkl4f3\" (IMP-737) abierta para \"Crisis de Entrega con Cliente Clave\". El Administrador asignará los roles antes de iniciar.",
+      "kind": "system",
+      "createdAt": "2026-12-16T03:27:46.941Z"
+    },
+    {
+      "id": "msg-1797392024340",
+      "sessionId": "sess-1797392024339",
+      "room": "lobby",
+      "senderId": "system",
+      "senderName": "Administrador Impulsa",
+      "senderRole": "admin",
+      "text": "Sala \"Sala E2E mxpkssbb\" (IMP-803) abierta para \"Crisis de Entrega con Cliente Clave\". El Administrador asignará los roles antes de iniciar.",
+      "kind": "system",
+      "createdAt": "2026-12-16T03:33:44.340Z"
+    },
+    {
+      "id": "msg-1797392051638",
+      "sessionId": "sess-1797392024339",
+      "room": "global",
+      "senderId": "system",
+      "senderName": "Administrador Impulsa",
+      "senderRole": "admin",
+      "text": "El Administrador inició el juego: \"Crisis de Entrega con Cliente Clave\" está ahora en vivo.",
+      "kind": "system",
+      "createdAt": "2026-12-16T03:34:11.638Z"
+    }
+  ],
+  "calendar": [
+    {
+      "id": "cal-1",
+      "sessionId": "sess-1",
+      "title": "Simulación: Crisis de Entrega con Cliente Clave",
+      "type": "simulacion",
+      "scheduledFor": "2026-12-15T16:30",
+      "responsibleId": "pl-sofia",
+      "responsibleName": "Sofía Mendoza",
+      "reminderMinutesBefore": 10,
+      "status": "en_curso",
+      "participantsCount": 4
+    },
+    {
+      "id": "cal-2",
+      "sessionId": "sess-1",
+      "title": "Minijuego Cooperativo: Puente de Decisiones",
+      "type": "minijuego",
+      "scheduledFor": "2026-12-15T17:00",
+      "responsibleId": "pl-diego",
+      "responsibleName": "Diego Paredes",
+      "reminderMinutesBefore": 5,
+      "status": "pendiente",
+      "participantsCount": 4
+    },
+    {
+      "id": "cal-3",
+      "sessionId": "sess-1",
+      "title": "Pausa Activa y Reconocimiento de Hitos",
+      "type": "convivencia",
+      "scheduledFor": "2026-12-15T17:20",
+      "responsibleId": "pl-valeria",
+      "responsibleName": "Valeria Ríos",
+      "reminderMinutesBefore": 5,
+      "status": "pendiente",
+      "participantsCount": 4
+    }
+  ],
+  "feedback": [
+    {
+      "id": "fb-1",
+      "sessionId": "sess-1",
+      "playerId": "pl-sofia",
+      "playerName": "Sofía Mendoza",
+      "coachName": "Lucía Vega",
+      "note": "Comunicación serena bajo presión; delegó roles técnicos rápidamente al detectar duplicidad.",
+      "competency": "liderazgo",
+      "rating": 85,
+      "createdAt": "2026-12-16T01:31:50.888Z"
+    },
+    {
+      "id": "fb-2",
+      "sessionId": "sess-1",
+      "playerId": "pl-valeria",
+      "playerName": "Valeria Ríos",
+      "coachName": "Lucía Vega",
+      "note": "Excelente escucha activa en Sala de Reuniones para proponer salida colaborativa.",
+      "competency": "resolucion_conflictos",
+      "rating": 82,
+      "createdAt": "2026-12-16T01:31:50.888Z"
+    }
+  ],
+  "convivencia": [
+    {
+      "id": "conv-1",
+      "sessionId": "sess-1",
+      "title": "Café de bienvenida e integración del equipo Alfa",
+      "category": "rompehielos",
+      "initiatorName": "Sofía Mendoza",
+      "participantsCount": 4,
+      "createdAt": "2026-12-16T01:31:50.888Z"
+    }
+  ],
+  "minigame": {
+    "round": 1,
+    "active": false,
+    "timeLeftSeconds": 0,
+    "targetSum": 15,
+    "nodes": [
+      {
+        "id": "n1",
+        "label": "Nodo Logística",
+        "value": 4
+      },
+      {
+        "id": "n2",
+        "label": "Nodo Calidad",
+        "value": 6
+      },
+      {
+        "id": "n3",
+        "label": "Nodo Cliente",
+        "value": 5
+      },
+      {
+        "id": "n4",
+        "label": "Nodo Desvío",
+        "value": 3
+      }
+    ],
+    "teamScore": 140,
+    "roundsWon": 1,
+    "lastOutcome": "Tiempo de ronda agotado. Pueden iniciar una nueva ronda cooperativa."
+  }
+}
