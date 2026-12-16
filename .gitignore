@@ -1,0 +1,18 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Herramientas locales y artefactos de AI Studio
+.atl/
+.aistudio/
+.deploy/
+bun.lock
+
+# Paquetes exportados y copia local del brief
+*.zip
+/*.pdf

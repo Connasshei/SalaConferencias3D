@@ -1,0 +1,6 @@
+{
+  "name": "Consultora Impulsa — Oficina Virtual Gamificada",
+  "description": "Plataforma web 3D estilo Roblox para entrenamiento de trabajo en equipo, resolución de conflictos, liderazgo bajo presión y analítica de coaching.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
